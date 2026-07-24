@@ -1,8 +1,4 @@
-# TheGallery-
-The Gallery made of collaboration with cursor ai
-
-
-# TheGallery — Photo Gallery
+# Lumina — Photo Gallery
 
 A premium dark-themed photo library and viewing gallery built with Vite, React, TypeScript, Tailwind CSS, and Framer Motion.
 
